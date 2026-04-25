@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Cafetería Dulce & Sano - Jugos naturales, sándwiches, galletas y productos de confitería">
+    <title>Dulce & Sano - Cafetería</title>
+    <style>
+        /* Estilos básicos para mejor apariencia */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #fef8e7;
+            color: #4a3728;
+            line-height: 1.6;
+        }
+        header {
+            background: linear-gradient(135deg, #d4a373, #b5835a);
+            color: white;
+            text-align: center;
+            padding: 2rem;
+            border-radius: 0 0 20px 20px;
+        }
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+        header p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+        nav {
+            background-color: #5c3b2a;
+            padding: 1rem;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 1rem;
+            font-weight: bold;
+            padding: 0.5rem 1rem;
+            border-radius: 25px;
+            transition: background 0.3s;
+        }
+        nav a:hover {
+            background-color: #d4a373;
+            color: #4a3728;
+        }
+        main {
+            max-width: 1100px;
+            margin: 2rem auto;
+            padding: 0 1.5rem;
+        }
+        h2 {
+            color: #b5835a;
+            border-left: 5px solid #d4a373;
+            padding-left: 1rem;
+            margin: 2rem 0 1rem 0;
+        }
+        .productos-lista {
+            background-color: #fff5ed;
+            padding: 1.5rem;
+            border-radius: 15px;
+            margin: 1rem 0;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        ul {
+            margin-left: 2rem;
+        }
+        li {
+            margin: 0.5rem 0;
+            font-size: 1.1rem;
+        }
+        .galeria {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1.5rem;
+            justify-content: center;
+            margin: 1.5rem 0;
+        }
+        .producto-card {
+            background: white;
+            border-radius: 15px;
+            padding: 1rem;
+            width: 280px;
+            text-align: center;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+        .producto-card:hover {
+            transform: translateY(-5px);
+        }
+        .producto-card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+        .producto-card h3 {
+            margin: 0.8rem 0 0.3rem;
+            color: #b5835a;
+        }
+        .producto-card p {
+            color: #6b4c3a;
+            font-weight: bold;
+        }
+        .enlace-externo {
+            background-color: #d4a373;
+            text-align: center;
+            padding: 1.5rem;
+            border-radius: 15px;
+            margin: 2rem 0;
+        }
+        .enlace-externo a {
+            color: white;
+            font-size: 1.2rem;
+            font-weight: bold;
+            text-decoration: none;
+            background-color: #5c3b2a;
+            padding: 0.8rem 1.5rem;
+            border-radius: 50px;
+            display: inline-block;
+            transition: background 0.3s;
+        }
+        .enlace-externo a:hover {
+            background-color: #3e2a1f;
+        }
+        footer {
+            background-color: #5c3b2a;
+            color: white;
+            text-align: center;
+            padding: 1.5rem;
+            margin-top: 2rem;
+        }
+        footer p {
+            margin: 0.5rem 0;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Enlace de accesibilidad (skip to main) -->
+    <a href="#contenido-principal" style="position: absolute; top: -40px; left: 0; background: #b5835a; color: white; padding: 8px; text-decoration: none;">Saltar al contenido principal</a>
+
+    <!-- ETIQUETA SEMÁNTICA 1: HEADER -->
+    <header>
+        <h1>☕ Dulce & Sano</h1>
+        <p>Jugos naturales • Sándwiches artesanales • Galletas caseras • Confitería gourmet</p>
+    </header>
+
+    <!-- Barra de navegación (nav NO es obligatorio pero ayuda) -->
+    <nav>
+        <a href="#productos">Productos</a>
+        <a href="#galeria">Galería</a>
+        <a href="#contacto">Contacto</a>
+    </nav>
+
+    <!-- ETIQUETA SEMÁNTICA 2: MAIN -->
+    <main id="contenido-principal">
+
+        <!-- Sección 1: Lista de productos (LISTA CON 3+ ELEMENTOS) -->
+        <section id="productos">
+            <h2>📋 Nuestros productos</h2>
+            <div class="productos-lista">
+                <ul>
+                    <li>🥤 Jugos naturales: Naranja, Fresa, Piña, Verde detox</li>
+                    <li>🥪 Sándwiches: Pollo y aguacate, Jamón y queso, Vegetariano, Club house</li>
+                    <li>🍪 Galletas: Chispas de chocolate, Avena y pasas, Mantequilla de maní</li>
+                    <li>🍰 Confitería: Brownies, Cheesecake, Pastel de zanahoria, Alfajores</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Sección 2: Galería de imágenes (3 IMÁGENES MÍNIMO) -->
+        <section id="galeria">
+            <h2>📸 Nuestros productos más pedidos</h2>
+            <div class="galeria">
+
+                <!-- PRODUCTO 1: Jugo natural -->
+                <div class="producto-card">
+                    <img src="https://cdn.pixabay.com/photo/2016/01/26/16/00/juice-1162314_640.jpg"
+                         alt="Vaso de jugo natural de naranja y frutas frescas">
+                    <h3>🥤 Jugo Natural</h3>
+                    <p>Frutas frescas, sin azúcar añadida</p>
+                </div>
+
+                <!-- PRODUCTO 2: Sándwich -->
+                <div class="producto-card">
+                    <img src="https://cdn.pixabay.com/photo/2017/03/23/19/57/sandwich-2169407_640.jpg"
+                         alt="Sándwich de pollo y verduras frescas">
+                    <h3>🥪 Sándwich Especial</h3>
+                    <p>Pollo, aguacate y lechuga en pan artesanal</p>
+                </div>
+
+                <!-- PRODUCTO 3: Galletas -->
+                <div class="producto-card">
+                    <img src="https://cdn.pixabay.com/photo/2016/11/29/08/42/biscuit-1868631_640.jpg"
+                         alt="Galletas caseras con chispas de chocolate">
+                    <h3>🍪 Galletas Caseras</h3>
+                    <p>Horneadas cada mañana con ingredientes naturales</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ENLACE EXTERNO (obligatorio) -->
+        <section id="enlace">
+            <h2>🌐 ¿Quieres saber más sobre ingredientes saludables?</h2>
+            <div class="enlace-externo">
+                <a href="https://www.who.int/es/news-room/fact-sheets/detail/healthy-diet" target="_blank" rel="noopener noreferrer">
+                    📚 Guía de alimentación saludable de la OMS
+                </a>
+            </div>
+        </section>
+
+        <!-- Sección opcional de contacto -->
+        <section id="contacto">
+            <h2>📍 Visítanos</h2>
+            <p>📞 Teléfono: +34 912 345 678</p>
+            <p>📧 Email: hola@dulceysano.com</p>
+            <p>📷 Instagram: @dulceysano_cafe</p>
+        </section>
+
+    </main>
+
+    <!-- ETIQUETA SEMÁNTICA 3: FOOTER -->
+    <footer>
+        <p>🍩 Dulce & Sano - Donde lo saludable es delicioso 🥗</p>
+        <p>&copy; 2025 - Proyecto final de HTML5 | Cafetería</p>
+        <p>Imágenes con licencia libre de Pixabay</p>
+    </footer>
+
+</body>
+</html>
